@@ -12,3 +12,4 @@
 *.7z
 *.pyc
 __pycache__/
+private/
