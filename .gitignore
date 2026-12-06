@@ -1,0 +1,14 @@
+.DS_Store
+*.raw
+*.mem
+*.dmp
+*.vmem
+*.E01
+*.dd
+*.img
+*.hiv
+*.reg
+*.zip
+*.7z
+*.pyc
+__pycache__/
